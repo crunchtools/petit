@@ -27,6 +27,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   tagged (4.10.0 to 4.10.2 shipped labelled 4.8.0); it reads 4.10.4, the
   current release, so nothing changes today.
 
+### Fixed
+
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+
 ## [4.10.4] - 2026-11-11
 
 ### Changed
