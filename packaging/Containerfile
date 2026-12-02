@@ -85,7 +85,7 @@ FROM registry.access.redhat.com/ubi8/ubi@sha256:432e88be04b5561187a01fe33429cd2c
 FROM registry.access.redhat.com/ubi9/ubi@sha256:6636b79fba9e5044360366f189333c30b5ce528efd92c40c68b074592b971fcd AS smoke-ubi9
 FROM registry.access.redhat.com/ubi10/ubi@sha256:87ceab8634a53a36c75a8ba7282f09f11c46ab3e8906db6c6d2b3cd2a7dc4f4e AS smoke-ubi10
 FROM docker.io/library/almalinux:9@sha256:02df05719ef287ebd0df0a1eedb9172a00bd70703aed7b25660e426b8e0d6047 AS smoke-alma9
-FROM quay.io/centos/centos:stream10@sha256:b042adb7687b322f80765277b552dcdd9c5f98bd3ca64e2f46175d2ae55fc82b AS smoke-centos10
+FROM quay.io/centos/centos:stream10@sha256:7425e78c14220527a40d90423349b45de4eeec3edfa42e02c96b2aabbd71f37e AS smoke-centos10
 FROM registry.fedoraproject.org/fedora:44@sha256:d5c6ac6d50556aa47f5b39f08964cdf1a57d182e1d21c172368ba9aed188b0e7 AS smoke-fedora
 FROM docker.io/library/amazonlinux:2023@sha256:edd3297df7d444ab9a7896b763d5305d4bab57d2fb3943e831c1713b97d32d9d AS smoke-al2023
 FROM registry.suse.com/bci/bci-base:15.7@sha256:8cd100ae2ec5ab23d6ec7aa1c0fe2dc30ca852c609406097797c9d298b7decdd AS smoke-bci15
